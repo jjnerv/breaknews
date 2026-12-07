@@ -29,7 +29,17 @@ app.get("/", (req, res) => {
 });
 
 app.use(express.json());
-app.use("/user", route);
+app.use("/user", 
+swaggerUi.setup(null, {
+    swaggerOptions: {
+        requestInterceptor: function(request){
+            request.headers.Origin = `http://localhost:3000`;
+            return request;
+        },
+        url: `http://localhost:3000/docs/api-doc`
+    }
+}),  
+  route);
 app.use("/auth", authRoutes);
 app.use("/news", newsRoute);
 app.use("/doc", swaggerRoute);
