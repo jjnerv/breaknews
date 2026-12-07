@@ -11,16 +11,16 @@
   "servers": [
     {
       "url": "https://api-breakingnews.onrender.com",
-      "description": "Render"
+      "description": "Render server"
     },
 
     {
       "url": "http://localhost:5002",
-      "description": "Local"
+      "description": "Local server"
     },
     {
       "url": "https://breakingnews.herokuapp.com",
-      "description": "Heroku"
+      "description": "Heroku server"
     }
   ],
   "paths": {
