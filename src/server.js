@@ -16,7 +16,7 @@ const PORT = process.env.PORT;
 connectDatabase();
 
 app.use(cors({
-  origin: "http://localhost:5002",
+  origin: ["http://localhost:5002", "https://breaknews-tvq1.onrender.com"],
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
   allowedHeaders: ["Content-Type", "Authorization"],
 }));
