@@ -12,17 +12,11 @@ dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT;
+const cors = require("cors");
 
 connectDatabase();
 
-app.use(cors({
-  origin: [
-    "http://localhost:5002",
-      "https://breaknws-tvq1.onrender.com",
-    "https://breaknews-tvq1.onrender.com"],
-  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-  allowedHeaders: ["Content-Type", "Authorization"],
-}));
+app.use(cors());
 
 app.get("/", (req, res) => {
   res.send("Hello, World!");
