@@ -33,10 +33,10 @@ app.use("/user",
 swaggerUi.setup(null, {
     swaggerOptions: {
         requestInterceptor: function(request){
-            request.headers.Origin = `http://localhost:3000`;
+            request.headers.Origin = `https://breaknews-tvq1.onrender.com`;
             return request;
         },
-        url: `http://localhost:3000/docs/api-doc`
+        url: `https://breaknews-tvq1.onrender.com/user`,
     }
 }),  
   route);
