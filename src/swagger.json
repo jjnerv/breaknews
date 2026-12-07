@@ -23,6 +23,7 @@
       "description": "Heroku server"
     }
   ],
+  "Access-Control-Allow-Headers": "Content-Type, api_key, Authorization",
   "paths": {
     "/user/create": {
       "post": {

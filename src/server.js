@@ -37,7 +37,7 @@ swaggerUi.setup(null, {
             request.headers.Origin = `https://breaknews-tvq1.onrender.com`;
             return request;
         },
-        url: `https://breaknews-tvq1.onrender.com/user`,
+        url: `https://breaknews-tvq1.onrender.com/docs`,
     }
 }),  
   route);
