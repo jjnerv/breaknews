@@ -4,6 +4,7 @@ import route from "./routes/user.route.js";
 import dotenv from "dotenv";
 import authRoutes from "./routes/auth.routes.js";
 import swaggerRoute from "./routes/swagger.router.js";
+import swaggerUi from "swagger-ui-express";
 
 import newsRoute from "./routes/news.route.js"
 import cors from "cors";
