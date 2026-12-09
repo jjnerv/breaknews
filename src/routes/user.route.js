@@ -5,7 +5,7 @@ import { loginService } from "../services/auth.service.js";
 
 const route = Router();
 
-route.post("/", createUsers);
+route.post("/create", createUsers);
 route.get("/", getAllUsers);
 route.get("/auth", loginService);
 route.get("/:id", validId, validUser, getUserById);
