@@ -13,7 +13,10 @@
       "url": "https://api-breakingnews.onrender.com",
       "description": "Render server"
     },
-
+    {
+      "url": "https://breaknews-tvq1.onrender.com/",
+      "description": "Render server"
+    },
     {
       "url": "http://localhost:5002",
       "description": "Local server"
