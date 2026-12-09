@@ -42,9 +42,9 @@
               "examples": {
                 "Users": {
                   "value": {
-                    "name": "Fernando Souza",
-                    "username": "fecode",
-                    "email": "fsouza@gmail.com",
+                    "name": "Ever Santos",
+                    "username": "escode",
+                    "email": "esantos@gmail.com",
                     "password": "12345",
                     "avatar": "https://i.imgur.com/Ry1cb5M.png",
                     "background": "https://images.wallpapersden.com/image/download/triangle-8k-blue-pattern_bGZlbmiUmZqaraWkpJRmbmdlrWZlbWU.jpg"
@@ -161,7 +161,7 @@
               "examples": {
                 "Users": {
                   "value": {
-                    "name": "Fernando Souza"
+                    "name": "Ever Santos"
                   }
                 }
               }
