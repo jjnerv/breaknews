@@ -10,10 +10,6 @@
   },
   "servers": [
     {
-      "url": "https://api-breakingnews.onrender.com",
-      "description": "Render server"
-    },
-    {
       "url": "https://breaknews-tvq1.onrender.com/",
       "description": "Render server"
     },
@@ -22,7 +18,7 @@
       "description": "Local server"
     },
     {
-      "url": "https://breakingnews.herokuapp.com",
+      "url": "https://breaknews.herokuapp.com",
       "description": "Heroku server"
     }
   ],
